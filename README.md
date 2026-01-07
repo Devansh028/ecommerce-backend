@@ -70,9 +70,8 @@ POST /api/auth/register
   "email": "devansh@gmail.com",
   "password": "password123"
 }
-
+```
 Response:
-
 {
   "token": "JWT_TOKEN"
 }
